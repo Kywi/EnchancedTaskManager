@@ -14,18 +14,9 @@ It came out of a real need: on a shared server you sometimes have to take down e
 
 A typical workflow: search for the process you're about to update, see who's holding it open, select the rows, and hit **Kill processes**.
 
-## Screenshot of the layout
+## Screenshot
 
-```
-+-------------------------------+   Find by process name
-|  Name      User      Id       |   [ 1cv7s        ] [Find] [X]
-|  ...       ...       ...       |
-|  ...       ...       ...       |   Find by user name
-|                               |   [             ] [Find] [X]
-|                               |
-|                               |   [     Kill processes     ]
-+-------------------------------+
-```
+![Enhanced Task Manager](docs/uiExample.png)
 
 ## Usage
 
